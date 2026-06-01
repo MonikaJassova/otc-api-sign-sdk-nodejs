@@ -16,7 +16,7 @@ following credentials retrieved by the agency:
 * context.getSecurityToken()
 
 
-For complete source code, see :github_repo_master:`samples-doc/functiongraph/fg-ecs-stop<samples-doc/functiongraph/fg-ecs-stop>` on GitHub.
+For complete source code, see :github_repo_master:`samples-doc/functiongraph/fg-ecs-start<samples-doc/functiongraph/fg-ecs-start>` on GitHub.
 
 Deployment
 ----------
